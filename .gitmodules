@@ -1,0 +1,12 @@
+[submodule "tools-techiniques-arturo"]
+	path = tools-techiniques-arturo
+	url = https://github.com/mardsouza/tools-techiniques-arturo.git
+[submodule "csc-data-science-leonid"]
+	path = csc-data-science-leonid
+	url = https://github.com/mardsouza/csc-data-science-leonid.git
+[submodule "an-csc-chile-2026-db-exercises"]
+	path = an-csc-chile-2026-db-exercises
+	url = https://gitlab.cern.ch/desousma/an-csc-chile-2026-db-exercises.git
+[submodule "jromero-hands_on_VR_CSC2026"]
+	path = jromero-hands_on_VR_CSC2026
+	url = https://github.com/mardsouza/jromero-hands_on_VR_CSC2026.git
